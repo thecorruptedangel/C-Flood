@@ -1,0 +1,44 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+
+# Executables
+cflood
+cflood.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vim/
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# CMake (if added in future)
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Dependencies (if vendored)
+openssl/
+lib/
+include/
